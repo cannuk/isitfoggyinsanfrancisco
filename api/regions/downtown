@@ -2,12 +2,12 @@
   "region": "downtown",
   "fogLevel": "heavy",
   "visibilityScore": 0,
-  "timestamp": "2026-12-18T06:10:43.459Z",
+  "timestamp": "2026-12-18T13:36:44.042Z",
   "landmarks": [
     {
       "name": "transamerica-pyramid",
       "visible": false,
-      "similarity": 0.22
+      "similarity": 0.3
     },
     {
       "name": "treasure-island",
