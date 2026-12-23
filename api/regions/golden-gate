@@ -2,22 +2,22 @@
   "region": "golden-gate",
   "fogLevel": "moderate",
   "visibilityScore": 33,
-  "timestamp": "2026-12-22T20:10:43.480Z",
+  "timestamp": "2026-12-23T00:59:37.814Z",
   "landmarks": [
     {
       "name": "gg-bridge-south-tower",
       "visible": false,
-      "similarity": 0.35
+      "similarity": 0.19
     },
     {
       "name": "marin-headlands",
       "visible": true,
-      "similarity": 0.8
+      "similarity": 0.71
     },
     {
       "name": "palace-of-fine-arts",
       "visible": false,
-      "similarity": 0.26
+      "similarity": 0.32
     }
   ]
 }
