@@ -3,17 +3,17 @@
     "region": "downtown",
     "fogLevel": "light",
     "visibilityScore": 50,
-    "timestamp": "2026-12-30T18:14:27.536Z",
+    "timestamp": "2026-12-31T00:17:34.705Z",
     "landmarks": [
       {
         "name": "transamerica-pyramid",
         "visible": false,
-        "similarity": 0.17
+        "similarity": 0.43
       },
       {
         "name": "treasure-island",
         "visible": true,
-        "similarity": 0.39
+        "similarity": 0.56
       }
     ]
   },
@@ -21,17 +21,17 @@
     "region": "golden-gate",
     "fogLevel": "moderate",
     "visibilityScore": 33,
-    "timestamp": "2026-12-30T18:14:28.822Z",
+    "timestamp": "2026-12-31T00:17:36.265Z",
     "landmarks": [
       {
         "name": "gg-bridge-south-tower",
         "visible": false,
-        "similarity": 0.27
+        "similarity": 0.43
       },
       {
         "name": "marin-headlands",
         "visible": true,
-        "similarity": 0.76
+        "similarity": 0.77
       },
       {
         "name": "palace-of-fine-arts",
